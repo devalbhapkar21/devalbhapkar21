@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Deval Bhapkar</h1>
-<h3 align="center">Data Analytics and AI Enthusiast</h3>
+<h3 align="center">Generative and Agentic AI Enthusiast</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=devalbhapkar21&label=Profile%20views&color=0e75b6&style=flat" alt="devalbhapkar21" /> </p>
 
-- 🌱 I’m currently learning **Generative AI, Cloud Technologies **
+- 🌱 I’m currently learning **Generative AI, Agentic AI **
 
-- 💬 Ask me about **SQL , Python , TABLEAU , Power BI , Data Analytics , NLP **
+- 💬 Ask me about **SQL , Python , Langchain, Langgraph, FastAPI, NLP **
 
 - 📫 How to reach me **devalbhapkar@gmail.com**
 
